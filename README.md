@@ -8,7 +8,10 @@
 - [ ] Zed extension in git submodule
   - Submodule needed for the Zed extension list
   - Tasks go in the tasks.json file (cannot be defined in code)
-  - TreeSitter: [tree-sitter-http](https://github.com/rest-nvim/tree-sitter-http)
+  - TreeSitter:
+    - [tree-sitter-http](https://github.com/rest-nvim/tree-sitter-http)
+    - [kulala-ls/tree-sitter](https://github.com/mistweaverco/kulala-ls/tree/main/pkg/tree-sitter)
+
 - [ ] cli helper
   - Select snippet by `ZED_FILE` by `ZED_ROW` note tasks only work on saved files.
   - Execute actual request
@@ -23,4 +26,4 @@
 - [ ] Language Server
   - Needed for auto install by Zed (kinda evil)
   - Maybe using [auto-lsp](https://crates.io/crates/auto-lsp)
-  - Take insperation from [kulala-ls](https://github.com/mistweaverco/kulala-ls)
+  - Take inspiration from [kulala-ls](https://github.com/mistweaverco/kulala-ls)
